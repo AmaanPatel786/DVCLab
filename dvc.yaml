@@ -1,6 +1,6 @@
 stages:
   preprocess:
-    cmd: \
+    cmd: python preprocess.py
     deps:
     - data.csv
     - preprocess.py
