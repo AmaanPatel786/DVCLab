@@ -1,0 +1,15 @@
+stages:
+  preprocess:
+    cmd: \
+    deps:
+    - data.csv
+    - preprocess.py
+    outs:
+    - cleaned.csv
+  train:
+    cmd: \
+    deps:
+    - cleaned.csv
+    - train.py
+    outs:
+    - model.pkl
