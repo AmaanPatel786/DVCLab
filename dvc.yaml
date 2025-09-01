@@ -5,11 +5,11 @@ stages:
     - data.csv
     - preprocess.py
     outs:
-    - cleaned.csv
+    - processed.csv   
   train:
-    cmd: \
+    cmd: python train.py
     deps:
-    - cleaned.csv
     - train.py
+    - processed.csv
     outs:
     - model.pkl
